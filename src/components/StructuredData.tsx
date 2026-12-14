@@ -20,8 +20,11 @@ export const PUBLISHER = {
 
 export const AUTHOR = {
   '@type': 'Person',
+  // Same @id the Person on mikemackintosh.com declares, so both sites describe one entity.
+  '@id': 'https://www.mikemackintosh.com/#person',
   name: 'Mike Mackintosh',
-  url: 'https://x.com/mikemackintosh',
+  url: 'https://www.mikemackintosh.com/',
+  sameAs: ['https://x.com/mikemackintosh'],
 } as const
 
 /**

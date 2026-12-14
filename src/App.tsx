@@ -145,7 +145,12 @@ function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-2 border-t border-rule pt-6 font-mono text-[10px] uppercase tracking-[0.14em] text-ink-faint sm:flex-row sm:justify-between">
-          <span>&copy; {year} Mike Mackintosh</span>
+          <span>
+            &copy; {year}{' '}
+            <a href="https://www.mikemackintosh.com/" className="transition hover:text-ink">
+              Mike Mackintosh
+            </a>
+          </span>
           <span>All rights reserved</span>
         </div>
       </div>

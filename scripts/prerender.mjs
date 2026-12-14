@@ -83,7 +83,7 @@ for (const ep of episodes) {
   if (se) publishedFor.set(`${se[0]}-${se[1]}`, ep.published)
 }
 
-const AUTHOR = { '@type': 'Person', name: 'Mike Mackintosh', url: 'https://x.com/mikemackintosh' }
+const AUTHOR = { '@type': 'Person', '@id': 'https://www.mikemackintosh.com/#person', name: 'Mike Mackintosh', url: 'https://www.mikemackintosh.com/', sameAs: ['https://x.com/mikemackintosh'] }
 const PUBLISHER = {
   '@type': 'Organization',
   name: SITE_NAME,
